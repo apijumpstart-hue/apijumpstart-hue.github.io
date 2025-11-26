@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centered Responsive Image (Light Purple)</title>
+    <style>
+        /*
+         * 1. Reset margin/padding.
+         * 2. Set the light purple background (#E6E6FA is 'Lavender').
+         * 3. Use Flexbox for perfect centering.
+         */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #E6E6FA; /* Light purple background (Lavender) */
+            min-height: 100vh; /* Ensure body covers the full viewport height */
+            display: flex; /* Enable flex container */
+            justify-content: center; /* Center content horizontally */
+            align-items: center; /* Center content vertically */
+            overflow: hidden; /* Prevent body scrollbars from showing */
+        }
+
+        /*
+         * 1. Set max width relative to the viewport.
+         * 2. Ensure the image scales correctly and maintains aspect ratio.
+         */
+        .responsive-image {
+            max-width: 80vw; /* Takes up no more than 80% of the viewport width */
+            height: auto; /* Maintains the image's aspect ratio */
+            display: block; /* Removes any extra space below the image */
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); /* Optional: A nice drop shadow */
+        }
+    </style>
+</head>
+<body>
+    <img src="meme.png" alt="A responsive meme image" class="responsive-image">
+</body>
+</html>
